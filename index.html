@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Test de menu</title>
+  <title>Les chiens et les chats</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -12,19 +12,24 @@
   <header class="header header--home">
 
     <!-- Menu principal -->
-    <button class="burger" type="button" aria-label="Menu">
+    <!-- Bouton qui ouvre le menu -->
+    <button class="burger" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
       🍔
     </button>
 
-    <nav class="menu" aria-label="Main menu">
-      <button class="menu__close burger burger--close" type="button" aria-label="Close the menu">
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <!-- Bouton qui ferme le menu (il reçoit le focus à l'ouverture) -->
+      <button class="menu__close burger burger--close" popovertarget="menu" popovertargetaction="hide" type="button" aria-label="Fermer le menu" autofocus>
         🍔
       </button>
       <ul class="menu__list">
-        <li class="menu__item"><a class="menu__link" href="#">Item de menu un</a></li>
-        <li class="menu__item"><a class="menu__link" href="#">Item de menu deux</a></li>
-        <li class="menu__item"><a class="menu__link" href="#">Item de menu trois</a></li>
-        <li class="menu__item"><a class="menu__link" href="#">Item de menu quatre</a></li>
+        <li class="menu__item"><a class="menu__link" href="index.html">Accueil principal</a></li>
+        <li class="menu__item"><a class="menu__link" href="cats/index.html">Accueil chats</a></li>
+        <li class="menu__item"><a class="menu__link" href="cats/chat-1.html">Chat 1</a></li>
+        <li class="menu__item"><a class="menu__link" href="cats/chat-2.html">Chat 2</a></li>
+        <li class="menu__item"><a class="menu__link" href="dogs/index.html">Accueil chiens</a></li>
+        <li class="menu__item"><a class="menu__link" href="dogs/chien-1.html">Chien 1</a></li>
+        <li class="menu__item"><a class="menu__link" href="dogs/chien-2.html">Chien 2</a></li>
       </ul>
     </nav>
     <!-- Fin du menu principal -->
@@ -32,10 +37,9 @@
 
   <!-- Contenu principal de la page -->
   <main>
-    <h1>Test de menu</h1>
+    <h1>Les chiens et les chats</h1>
     <p>
-      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veniam fugit maiores accusamus quisquam ad veritatis
-      officiis numquam ex rem porro, amet sapiente eaque. Rerum excepturi eaque atque ipsa quos mollitia.
+      Bienvenue sur notre site dédié aux chiens et aux chats ! Ici, vous trouverez des informations, des images et des conseils pour prendre soin de vos animaux de compagnie. Que vous soyez un amoureux des chiens ou un passionné de chats, nous avons quelque chose pour vous. Explorez nos pages pour découvrir les différentes races, leurs caractéristiques et comment leur offrir une vie heureuse et saine.
     </p>
   </main>
   <!-- Fin du contenu principal -->

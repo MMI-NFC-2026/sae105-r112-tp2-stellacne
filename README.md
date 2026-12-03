@@ -1,6 +1,6 @@
-Nom :
-Prénom :
-URL Netlify :
+Nom : CRENE
+Prénom : Stella
+URL Netlify : https://super-sfogliatella-fc1042.netlify.app 
 
 État initial : le bouton 🍔 ne fait rien, et la <nav> s'affiche en permanence sous le bouton (en double). On cherche à mettre en place un menu avec `popover`.
 
